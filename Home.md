@@ -7,7 +7,7 @@ redux rule they in one. You can only change data by dispatching action to store.
 It doesn't instead of MVC or whatever, it's improved them.
 Basic example
 ```go
-func counter(state interface{}, act Action) interface{} {
+func counter(state interface{}, act redux.Action) interface{} {
     if state == nil { return 0 }
     switch act.Type {
     case "INC":
