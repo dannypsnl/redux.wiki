@@ -5,6 +5,7 @@ The original use place is in GUI. The old way like MVC, MVVM have a problem.
 Who change the data? Can it change and change again(a -> b, b -> a, -> mean change here)?
 redux rule they in one. You can only change data by dispatching action to store.
 It doesn't instead of MVC or whatever, it's improved them.
+Basic example
 ```go
 func counter(state interface{}, act Action) interface{} {
     if state == nil { return 0 }
