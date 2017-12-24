@@ -21,5 +21,8 @@ func counter(state interface{}, act redux.Action) interface{} {
 
 func main() {
     store := redux.NewStore(counter)
+    store.GetState("counter") // counter state is 0
+    store.Dispatch(redux.SendAction("INC"))
+    store.GetState("counter") // Now counter state is 1
 }
 ```
