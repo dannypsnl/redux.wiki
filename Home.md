@@ -8,7 +8,7 @@ It doesn't instead of MVC or whatever, it's improved them.<br>
 Basic example
 ```go
 import (
-    "github.com/dannypsnl/redux"
+    "github.com/dannypsnl/redux/store"
     "github.com/dannypsnl/redux/action"
 )
 
@@ -25,7 +25,7 @@ func counter(state interface{}, act action.Action) interface{} {
 }
 
 func main() {
-    store := redux.NewStore(counter)
+    store := store.New(counter)
     store.GetState("counter") // counter state is 0
     store.Dispatch(action.New("INC"))
     store.GetState("counter") // Now counter state is 1
