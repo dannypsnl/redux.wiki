@@ -7,7 +7,12 @@ redux rule they in one. You can only change data by dispatching action to store.
 It doesn't instead of MVC or whatever, it's improved them.<br>
 Basic example
 ```go
-func counter(state interface{}, act redux.Action) interface{} {
+import (
+    "github.com/dannypsnl/redux"
+    "github.com/dannypsnl/redux/action"
+)
+
+func counter(state interface{}, act action.Action) interface{} {
     if state == nil { return 0 }
     switch act.Type {
     case "INC":
@@ -22,7 +27,7 @@ func counter(state interface{}, act redux.Action) interface{} {
 func main() {
     store := redux.NewStore(counter)
     store.GetState("counter") // counter state is 0
-    store.Dispatch(redux.SendAction("INC"))
+    store.Dispatch(action.New("INC"))
     store.GetState("counter") // Now counter state is 1
 }
 ```
