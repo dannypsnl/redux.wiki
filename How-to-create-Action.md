@@ -21,5 +21,5 @@ store.Dispatch(
         Arg("author", "dannypsnl").
         Arg("age", 20))
 ```
-It perfectly solved every problem will happened in first style.
-So I suggested is use it.
+It perfectly solved every problem will happened in first style.  
+So my suggest is use it.
