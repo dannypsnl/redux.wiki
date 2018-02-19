@@ -1,9 +1,9 @@
 Welcome to the redux-go wiki!<br>
 Redux is a package implement redux in Go.<br>
-What is redux? redux is a module help you manage data.<br>
+What is redux? redux is a module helps you manage data.<br>
 The original use place is in GUI. The old way like MVC, MVVM have a problem.<br>
 Who change the data? Can it change and change again(a -> b, b -> a, -> mean change here)?<br>
-redux rule they in one. You can only change data by dispatching action to store.<br>
+Redux rule they in one. You can only change data by dispatching action to store.<br>
 It doesn't instead of MVC or whatever, it's improved them.<br>
 Basic example
 ```go
