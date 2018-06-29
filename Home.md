@@ -8,26 +8,17 @@ It doesn't instead of MVC or whatever, it's improved them.<br>
 Basic example
 ```go
 import (
-    "github.com/dannypsnl/redux/store"
-    "github.com/dannypsnl/redux/action"
+    "github.com/dannypsnl/redux/v2/store"
 )
 
-func counter(state interface{}, act action.Action) interface{} {
-    if state == nil { return 0 }
-    switch act.Type {
-    case "INC":
-        return state.(int) + 1
-    case "DEC":
-        return state.(int) - 1
-    default:
-        return state
-    }
+func counter(state, payload int) int {
+    return state + payload
 }
 
 func main() {
     store := store.New(counter)
-    store.GetState("counter") // counter state is 0
-    store.Dispatch(action.New("INC"))
-    store.GetState("counter") // Now counter state is 1
+    store.StateOf(counter) // counter state is 0
+    store.Dispatch(10)
+    store.StateOf() // Now counter state is 10
 }
 ```
